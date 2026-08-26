@@ -1,0 +1,1272 @@
+# Translation of Themes - BusiCare in Portuguese (Brazil)
+# This file is distributed under the same license as the Themes - BusiCare package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-07-20 13:08:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Themes - BusiCare\n"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "BusiCare"
+msgstr "BusiCare"
+
+#. translators: 1: comment count number, 2: title.
+#: comments.php:38
+msgctxt "comments title"
+msgid "%1$s comment"
+msgid_plural "%1$s comments"
+msgstr[0] "%1$s comentário"
+msgstr[1] "%1$s comentários"
+
+#: template-parts/content-none.php:3
+msgid "Nothing found"
+msgstr "Nada encontrado"
+
+#: template-parts/auth-details.php:15
+msgid "View All Posts"
+msgstr "Ver todos os posts"
+
+#. Template Name of the theme
+msgid "Business Template"
+msgstr "Modelo Business"
+
+#: inc/widgets/sidebars.php:71 inc/widgets/sidebars.php:73
+msgid "WooCommerce sidebar widget area"
+msgstr "Área de widget WooCommerce da lateral"
+
+#: inc/header/header-nav.php:77
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d item"
+msgstr[1] "%d items"
+
+#: inc/header/header-nav.php:16
+msgid "Toggle navigation"
+msgstr "Alternar navegação"
+
+#: inc/customizer/single-blog-options.php:103
+msgid "Logo Width"
+msgstr "Largura do Logo"
+
+#: inc/customizer/helper-function.php:159
+msgid "%1$s  %2$s"
+msgstr "%1$s  %2$s"
+
+#: inc/customizer/general-settings.php:249
+#: inc/customizer/general-settings.php:265
+msgid "Container Width"
+msgstr "Largura do contentor"
+
+#: inc/customizer/general-settings.php:171
+msgid "Open link in a new tab"
+msgstr "Abrir link em nova aba"
+
+#: inc/customizer/general-settings.php:127
+#: inc/customizer/general-settings.php:206
+msgid "HTML"
+msgstr "HTML"
+
+#: inc/customizer/general-settings.php:126
+msgid "Button"
+msgstr "Botão"
+
+#: inc/customizer/general-settings.php:125
+msgid "None"
+msgstr "Nenhum"
+
+#: inc/customizer/general-settings.php:48
+msgid "Sticky Header"
+msgstr "Cabeçalho fixo"
+
+#: inc/customizer/general-settings.php:21
+msgid "Preloader"
+msgstr "Pré-carregar"
+
+#: inc/customizer/customizer_typography.php:1082
+msgid "Paragraph"
+msgstr "Parágrafo"
+
+#: inc/customizer/customizer_typography.php:464
+msgid "Section Title"
+msgstr "Título da seção"
+
+#: inc/customizer/customizer_typography.php:368
+msgid "Slider"
+msgstr "Slider"
+
+#: inc/customizer/customizer_typography.php:108
+#: inc/customizer/customizer_typography.php:181
+#: inc/customizer/customizer_typography.php:254
+#: inc/customizer/customizer_typography.php:328
+#: inc/customizer/customizer_typography.php:395
+#: inc/customizer/customizer_typography.php:492
+#: inc/customizer/customizer_typography.php:567
+#: inc/customizer/customizer_typography.php:663
+#: inc/customizer/customizer_typography.php:737
+#: inc/customizer/customizer_typography.php:811
+#: inc/customizer/customizer_typography.php:885
+#: inc/customizer/customizer_typography.php:960
+#: inc/customizer/customizer_typography.php:1034
+#: inc/customizer/customizer_typography.php:1109
+#: inc/customizer/customizer_typography.php:1183
+#: inc/customizer/customizer_typography.php:1251
+#: inc/customizer/customizer_typography.php:1349
+#: inc/customizer/customizer_typography.php:1425
+#: inc/customizer/customizer_typography.php:1500
+#: inc/customizer/customizer_typography.php:1595
+#: inc/customizer/customizer_typography.php:1668
+#: inc/customizer/customizer_typography.php:1764
+#: inc/customizer/customizer_typography.php:1838
+msgid "Font family"
+msgstr "Família de letras"
+
+#: inc/customizer/customizer_theme_style.php:47
+msgid "Layout style"
+msgstr "Estilo do layout"
+
+#: inc/customizer/customizer_theme_style.php:11
+msgid "Theme Layout"
+msgstr "Layout do tema"
+
+#: inc/customizer/customizer_color_back_settings.php:509
+msgid "Sidebar"
+msgstr "Lateral"
+
+#: inc/customizer/customizer_color_back_settings.php:319
+msgid "Banner Title"
+msgstr "Título do banner"
+
+#: inc/customizer/customizer_color_back_settings.php:306
+msgid "Banner"
+msgstr "Destaque"
+
+#: inc/customizer/customizer_color_back_settings.php:273
+#: inc/customizer/customizer_color_back_settings.php:610
+msgid "Background Color"
+msgstr "Cor de fundo"
+
+#: inc/customizer/customizer_color_back_settings.php:165
+#: inc/customizer/customizer_typography.php:227
+msgid "Menus"
+msgstr "Menus"
+
+#: functions.php:77 inc/customizer/customizer_color_back_settings.php:152
+msgid "Primary Menu"
+msgstr "Menu principal"
+
+#: inc/customizer/customizer_color_back_settings.php:143
+msgid "Text Hover Color"
+msgstr "Cor do texto ao passar com o rato"
+
+#: inc/customizer/customizer_color_back_settings.php:131
+#: inc/customizer/customizer_color_back_settings.php:549
+#: inc/customizer/customizer_color_back_settings.php:634
+msgid "Text Color"
+msgstr "Cor do texto"
+
+#: inc/customizer/customizer_color_back_settings.php:105
+#: inc/customizer/customizer_typography.php:154
+msgid "Site Tagline"
+msgstr "Resumo do site"
+
+#: inc/customizer/customizer_color_back_settings.php:91
+#: inc/customizer/customizer_color_back_settings.php:221
+#: inc/customizer/customizer_color_back_settings.php:297
+#: inc/customizer/customizer_color_back_settings.php:408
+#: inc/customizer/customizer_color_back_settings.php:573
+#: inc/customizer/customizer_color_back_settings.php:658
+msgid "Link Hover Color"
+msgstr "Cor das ligações ao passar com o rato"
+
+#: inc/customizer/customizer_color_back_settings.php:53
+#: inc/customizer/customizer_typography.php:82
+msgid "Site Title"
+msgstr "Título do site"
+
+#: inc/customizer/customizer_color_back_settings.php:22
+#: inc/customizer/customizer_typography.php:53
+msgid "Header"
+msgstr "Cabeçalho"
+
+#: inc/customizer/customizer_color_back_settings.php:15
+msgid "Background Image"
+msgstr "Imagem de fundo"
+
+#: inc/customizer/customizer-recommended-plugin.php:19
+msgid "Deactivate"
+msgstr "Desativar"
+
+#: inc/customizer/customizer-recommended-plugin.php:17
+msgid "Install and Activate"
+msgstr "Instalar e ativar"
+
+#: inc/customizer/customizer-recommended-plugin.php:16
+msgid "Recommended Plugin"
+msgstr "Plugins recomendados"
+
+#: inc/customizer/customizer-recommended-plugin.php:11
+msgid "Install and activate the %s plugin to take full advantage of all the features this theme has to offer."
+msgstr "Instale e ative o plug-in %s para aproveitar ao máximo todos os recursos que esse tema oferece."
+
+#: inc/customizer/customizer-pro-feature.php:108
+msgid "Dedicated support, widget and sidebar management."
+msgstr "Suporte dedicado, gerenciamento de widgets e barras laterais."
+
+#: inc/customizer/customizer-pro-feature.php:105
+msgid "The layout manager will help you rearrange all sections."
+msgstr "O gerenciador de layout o ajudará a reorganizar todas as seções."
+
+#: inc/customizer/customizer-pro-feature.php:103
+msgid "Show all your team members, clients, testimonials on front page."
+msgstr "Mostre todos os membros da sua equipe, clientes e depoimentos na primeira página."
+
+#: inc/customizer/customizer-pro-feature.php:102
+msgid "Theme comes with a beautifully designed section where you can manage your contact details."
+msgstr "O tema vem com uma seção bem projetada, onde você pode gerenciar seus detalhes de contato."
+
+#: inc/customizer/customizer-pro-feature.php:101
+msgid "Add as many services as you like. You can even display each service on a separate page."
+msgstr "Adicione quantos serviços desejar. Você pode até exibir cada serviço em uma página separada."
+
+#: inc/customizer/customizer-pro-feature.php:100
+msgid "PRO version comes with slide variation options, so you can adjust your content through text alignment."
+msgstr "A versão PRO vem com opções de variação de slide, para que você possa ajustar seu conteúdo através do alinhamento de texto."
+
+#: inc/customizer/customizer-pro-feature.php:99
+msgid "Create a professional-looking portfolio."
+msgstr "Crie um portfólio com aparência profissional."
+
+#: inc/customizer/customizer-pro-feature.php:98
+msgid "Theme comes with multiple page settings like multiple blog, portfolio 2/3/4 column, about us etc."
+msgstr "O tema vem com várias configurações de página, como vários blogs, coluna 2/3/4 do portfólio, sobre nós etc."
+
+#: inc/customizer/customizer-pro-feature.php:97
+msgid "With individual hook settings, you can insert html or php code according to your needs."
+msgstr "Com configurações de gancho individuais, você pode inserir código html ou php de acordo com suas necessidades."
+
+#: inc/customizer/customizer-pro-feature.php:72
+msgid "View PRO Details"
+msgstr "Ver detalhes do PRO"
+
+#: inc/customizer/customizer-pro-feature.php:65
+msgid "UPGRADE TO PRO"
+msgstr "ATUALIZE PARA PRO"
+
+#: inc/customizer/customizer-pro-feature.php:62
+msgid "Quality Support"
+msgstr "Suporte de qualidade"
+
+#: inc/customizer/customizer-pro-feature.php:58
+msgid "Section Reordering"
+msgstr "Reordenar seção"
+
+#: admin/tab-pages/getting-started.php:54
+#: inc/customizer/customizer-pro-feature.php:46
+msgid "Client Section"
+msgstr "Seção do cliente"
+
+#: inc/customizer/customizer-pro-feature.php:38
+msgid "Manage Contact Details"
+msgstr "Gerenciar detalhes do contato"
+
+#: inc/customizer/customizer-pro-feature.php:34
+msgid "Callout Section"
+msgstr "Seção de chamada"
+
+#: inc/customizer/customizer-pro-feature.php:30
+msgid "Create Unlimited Services"
+msgstr "Crie serviços ilimitados"
+
+#: inc/customizer/customizer-pro-feature.php:26
+msgid "Slide Variations"
+msgstr "Variações do slide"
+
+#: inc/customizer/customizer-pro-feature.php:22
+msgid "Portfolio Management"
+msgstr "Gerenciamento de portfólio"
+
+#: inc/customizer/customizer-pro-feature.php:18
+msgid "Multiple Page Templates"
+msgstr "Vários modelos de página"
+
+#: inc/customizer/customizer-pro-feature.php:14
+msgid "Advanced Hook Settings"
+msgstr "Configurações avançadas de gancho"
+
+#: inc/customizer/customizer-pro-feature.php:13
+#: inc/customizer/customizer-pro-feature.php:17
+#: inc/customizer/customizer-pro-feature.php:21
+#: inc/customizer/customizer-pro-feature.php:25
+#: inc/customizer/customizer-pro-feature.php:29
+#: inc/customizer/customizer-pro-feature.php:33
+#: inc/customizer/customizer-pro-feature.php:37
+#: inc/customizer/customizer-pro-feature.php:41
+#: inc/customizer/customizer-pro-feature.php:45
+#: inc/customizer/customizer-pro-feature.php:49
+#: inc/customizer/customizer-pro-feature.php:53
+#: inc/customizer/customizer-pro-feature.php:57
+#: inc/customizer/customizer-pro-feature.php:61
+msgid "PRO"
+msgstr "PRO"
+
+#: inc/breadcrumbs/breadcrumbs.php:67 inc/customizer/blog-options.php:62
+msgid "Category"
+msgstr "Categoria"
+
+#: inc/customizer/blog-options.php:61
+msgid "Author"
+msgstr "Autor"
+
+#: inc/customizer/blog-options.php:49
+msgid "Excerpt Length"
+msgstr "Tamanho do resumo"
+
+#: inc/customizer/blog-options.php:13
+msgid "Blog Page"
+msgstr "Página do Blog"
+
+#: header.php:30
+msgid "Skip to content"
+msgstr "Pular para o conteúdo"
+
+#: comments.php:54
+msgid "Comments are closed."
+msgstr "Os comentários estão fechados."
+
+#. translators: 1: plugin name.
+#: class-tgm-plugin-activation.php:3517
+msgid "%1$s installed successfully."
+msgstr "%1$s instalado com sucesso."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: class-tgm-plugin-activation.php:3498
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr "Atualizando o plugin %1$s (%2$d/%3$d)"
+
+#: class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr "Instalar"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: class-tgm-plugin-activation.php:2614
+msgid "Activate %2$s"
+msgstr "Ativar %2$s"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: class-tgm-plugin-activation.php:2608
+msgid "Update %2$s"
+msgstr "Atualizar %2$s"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: class-tgm-plugin-activation.php:2603
+msgid "Install %2$s"
+msgstr "Instalar %2$s"
+
+#: class-tgm-plugin-activation.php:2554
+msgid "Status"
+msgstr "Status"
+
+#: class-tgm-plugin-activation.php:2553
+msgid "Version"
+msgstr "Versão"
+
+#: class-tgm-plugin-activation.php:2549
+msgid "Type"
+msgstr "Tipo"
+
+#: class-tgm-plugin-activation.php:2547
+msgid "Plugin"
+msgstr "Plugin"
+
+#: class-tgm-plugin-activation.php:2533
+msgid "No plugins to install, update or activate."
+msgstr "Não há plugins para instalar, atualizar ou ativar."
+
+#: class-tgm-plugin-activation.php:2510
+msgid "Available version:"
+msgstr "Versão disponível:"
+
+#: class-tgm-plugin-activation.php:2490
+msgid "Installed version:"
+msgstr "Versão instalada:"
+
+#: class-tgm-plugin-activation.php:2333
+msgid "Update recommended"
+msgstr "Atualização recomendada"
+
+#: class-tgm-plugin-activation.php:2327
+msgid "Required Update Not Available"
+msgstr "Atualização necessária não disponível"
+
+#: class-tgm-plugin-activation.php:2315
+msgid "Not Installed"
+msgstr "Não instalado"
+
+#: class-tgm-plugin-activation.php:2276
+msgid "Recommended"
+msgstr "Recomendado"
+
+#. translators: %s: version number
+#: class-tgm-plugin-activation.php:1982
+msgid "TGMPA v%s"
+msgstr "TGMPA v%s"
+
+#: class-tgm-plugin-activation.php:396
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr "Há um ou mais plugins necessários ou recomendados para instalar, atualizar ou ativar."
+
+#. translators: 1: plugin name(s).
+#: class-tgm-plugin-activation.php:364
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] "O seguinte plugin recomendado está inativo no momento: %1$s."
+msgstr[1] "Os seguintes plugins recomendados estão inativos no momento: %1$s."
+
+#. translators: 1: plugin name(s).
+#: class-tgm-plugin-activation.php:358
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] "O seguinte plugin necessário, está inativo no momento: %1$s."
+msgstr[1] "Os seguintes plugins necessários, estão inativos no momento: %1$s."
+
+#. translators: 1: plugin name(s).
+#: class-tgm-plugin-activation.php:352
+msgid "There is an update available for %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] "Há uma atualização disponível para: %1$s."
+msgstr[1] "Existem atualizações disponíveis para os seguintes plugins: %1$s."
+
+#. translators: 1: plugin name(s).
+#: class-tgm-plugin-activation.php:346
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] "O seguinte plugin precisa ser atualizado para sua versão mais recente para garantir a máxima compatibilidade com este tema: %1$s."
+msgstr[1] "Os seguintes plugins precisam ser atualizados para a versão mais recente para garantir a máxima compatibilidade com este tema: %1$s."
+
+#. translators: 1: plugin name(s).
+#: class-tgm-plugin-activation.php:340
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] "Este tema recomenda o seguinte plugin: %1$s."
+msgstr[1] "Este tema recomenda os seguintes plugins: %1$s."
+
+#. translators: 1: plugin name(s).
+#: class-tgm-plugin-activation.php:334
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] "Este tema requer o seguinte plugin: %1$s."
+msgstr[1] "Este tema requer os seguintes plugins: %1$s."
+
+#: admin/tab-pages/getting-started.php:153
+msgid "Changelog"
+msgstr "Registro de alterações"
+
+#: admin/tab-pages/getting-started.php:147
+msgid "Pre-sales enquiry"
+msgstr "Consulta pré-venda"
+
+#: admin/tab-pages/getting-started.php:139
+msgid "Your feedback is valuable to us"
+msgstr "O seu feedback é valioso para nós"
+
+#: admin/tab-pages/getting-started.php:120
+msgid "Useful Links"
+msgstr "Links úteis"
+
+#: admin/tab-pages/getting-started.php:78
+msgid "Homepage Sections Before/After Hooks"
+msgstr "Seções da Homepage Antes / Depois de Ganchos"
+
+#: admin/tab-pages/getting-started.php:72
+msgid "Shop section with carousel effect"
+msgstr "Seção de loja com efeito carrossel"
+
+#: admin/tab-pages/getting-started.php:69
+msgid "Shop section with unlimited items"
+msgstr "Seção de loja com itens ilimitados"
+
+#: admin/tab-pages/getting-started.php:63
+msgid "Drag and drop section orders"
+msgstr "Arraste e solte ordens de seção"
+
+#: admin/tab-pages/getting-started.php:57
+msgid "Multiple Blog Templates"
+msgstr "Vários modelos de blog"
+
+#: admin/tab-pages/getting-started.php:111
+#: inc/customizer/customizer_typography.php:7
+msgid "Typography Settings"
+msgstr "Configurações de tipografia"
+
+#: admin/tab-pages/getting-started.php:105
+#: inc/customizer/general-settings.php:13
+msgid "General Settings"
+msgstr "Configurações gerais"
+
+#: admin/tab-pages/getting-started.php:102
+#: inc/customizer/customizer_typography.php:435
+msgid "Homepage Sections"
+msgstr "Seções da página inicial"
+
+#: admin/tab-pages/getting-started.php:99
+#: inc/customizer/customizer_color_back_settings.php:582
+#: inc/customizer/customizer_typography.php:1708
+#: inc/customizer/general-settings.php:386
+#: inc/customizer/general-settings.php:400
+msgid "Footer Widgets"
+msgstr "Widgets do rodapé"
+
+#: admin/tab-pages/getting-started.php:93
+msgid "Site Logo"
+msgstr "Logo do site"
+
+#: admin/tab-pages/getting-started.php:89
+msgid "Links to Customizer Settings"
+msgstr "Links para configurações do personalizador"
+
+#: admin/inc/include-companion.php:98
+msgid "Activate now"
+msgstr "Ativar agora"
+
+#: admin/inc/include-companion.php:97
+msgid "Activate SpiceBox now"
+msgstr "Ative o SpiceBox agora"
+
+#: admin/inc/include-companion.php:80
+msgid "Install SpiceBox Now"
+msgstr "Instalar o SpiceBox agora"
+
+#: admin/inc/include-companion.php:79
+msgid "To take advantage of this theme's features in the customizer you need to install the SpiceBox plugin."
+msgstr "Para aproveitar os recursos deste tema no personalizador, você precisa instalar o plugin SpiceBox."
+
+#: admin/inc/include-companion.php:80 admin/inc/include-companion.php:97
+msgid "SpiceBox"
+msgstr "SpiceBox"
+
+#: admin/inc/class-spicethemes-about-page.php:333
+#: class-tgm-plugin-activation.php:2321
+msgid "Active"
+msgstr "Ativo"
+
+#: admin/inc/class-spicethemes-about-page.php:328
+msgid "Activate %s now"
+msgstr "Ativar %s agora"
+
+#: admin/inc/class-spicethemes-about-page.php:311
+#: admin/inc/include-companion.php:81
+msgid "Install and activate"
+msgstr "Instalar e ativar"
+
+#: admin/inc/class-spicethemes-about-page.php:309
+msgid "Install %s now"
+msgstr "Instale %s agora"
+
+#: admin/tab-pages/getting-started.php:81
+msgid "One Click Demo Import"
+msgstr "Importar com um clique"
+
+#: admin/inc/class-spicethemes-about-page.php:231
+#: inc/customizer/customizer-recommended-plugin.php:15
+msgid "Recommended Actions"
+msgstr "Ações recomendadas"
+
+#: admin/inc/class-spicethemes-about-page.php:119
+msgid "Welcome to %1$s %2$s"
+msgstr "Bem-vindo ao %1$s %2$s"
+
+#: admin/inc/class-spicethemes-about-page.php:118
+msgid "About %1$s %2$s"
+msgstr "Perto %1$s %2$s"
+
+#: admin/inc/class-spicethemes-about-page.php:110
+msgid "View Theme Info"
+msgstr "Veja informações do tema"
+
+#: admin/inc/class-spicethemes-about-page.php:72
+#: admin/inc/include-companion.php:43 admin/inc/plugin-include-control.php:42
+#: inc/breadcrumbs/breadcrumbs.php:63
+msgid "Error"
+msgstr "Erro"
+
+#: admin/inc/class-spicethemes-about-page.php:71
+#: admin/inc/include-companion.php:42 admin/inc/plugin-include-control.php:41
+#: inc/customizer-notify/busicare-customizer-notify.php:109
+msgid "Activating"
+msgstr "Ativar"
+
+#: admin/inc/class-spicethemes-about-page.php:70
+#: admin/inc/include-companion.php:41 admin/inc/plugin-include-control.php:40
+msgid "Installing"
+msgstr "Instalando"
+
+#: 404.php:19
+msgid "Go Back"
+msgstr "Voltar"
+
+#: template-business.php:34
+msgid "This template shows the homepage sections, and to show these sections you have to activate the companion plugin."
+msgstr "Este modelo mostra as seções da página inicial e, para mostrar essas seções, você deve ativar o plugin complementar."
+
+#: template-parts/content-search.php:16 template-parts/content-single.php:20
+#: template-parts/content.php:23
+msgid "By"
+msgstr "Por"
+
+#: template-parts/content-none.php:4
+msgid "Sorry, but nothing matched your search criteria. Please try again with some different keywords."
+msgstr "Desculpe, mas nada corresponde aos seus critérios de busca. Por favor, tente novamente com algumas palavras-chave diferentes."
+
+#. Template Name of the theme
+msgid "Full Width Page"
+msgstr "Página de Largura Completa"
+
+#: searchform.php:2
+msgctxt "placeholder"
+msgid "Search"
+msgstr "Busca"
+
+#: inc/widgets/sidebars.php:10 inc/widgets/sidebars.php:12
+msgid "Sidebar widget area"
+msgstr "Área de widget da barra lateral"
+
+#: inc/header/header-nav.php:39 inc/header/header-nav.php:49 searchform.php:3
+msgid "Search"
+msgstr "Busca"
+
+#: inc/customizer/single-blog-options.php:86
+msgid "Hide/Show Author Details"
+msgstr "Ocultar / mostrar detalhes do autor"
+
+#: inc/customizer/single-blog-options.php:72
+msgid "Hide/Show Tag"
+msgstr "Ocultar / Mostrar Tag"
+
+#: inc/customizer/single-blog-options.php:57
+msgid "Hide/Show Author Name"
+msgstr "Ocultar / mostrar o nome do autor"
+
+#: inc/customizer/single-blog-options.php:28
+msgid "Hide/Show Category"
+msgstr "Ocultar / Mostrar categoria"
+
+#: inc/customizer/general-settings.php:345
+#: inc/customizer/single-blog-options.php:12
+msgid "Single Post"
+msgstr "Post único"
+
+#: inc/customizer/general-settings.php:238
+msgid "Enable/Disable Cart Icon"
+msgstr "Ativar / desativar ícone do carrinho"
+
+#: inc/customizer/general-settings.php:222
+msgid "Enable/Disable Search Icon"
+msgstr "Ativar / desativar ícone de pesquisa"
+
+#: inc/customizer/general-settings.php:187
+msgid "Button Border Radius"
+msgstr "Raio da borda do botão"
+
+#: inc/customizer/general-settings.php:155
+msgid "Button Link"
+msgstr "Link do botão"
+
+#: inc/customizer/general-settings.php:294
+msgid "Enable/Disable Scroll to Top"
+msgstr "Habilitar / Desabilitar Role para cima"
+
+#: inc/customizer/general-settings.php:64
+msgid "Enable/Disable Sticky Header"
+msgstr "Ativar / desativar cabeçalho aderente"
+
+#: inc/customizer/general-settings.php:37
+msgid "Enable/Disable Preloader"
+msgstr "Habilitar / Desabilitar preloader"
+
+#: inc/customizer/customizer_typography.php:1811
+msgid "Footer Widget Content"
+msgstr "Conteúdo do widget de rodapé"
+
+#: inc/customizer/customizer_typography.php:1737
+msgid "Footer Widget Title"
+msgstr "Título do widget de rodapé"
+
+#: inc/customizer/customizer_typography.php:1641
+msgid "Sidebar Widget Content"
+msgstr "Conteúdo do widget da barra lateral"
+
+#: inc/customizer/customizer_typography.php:1568
+msgid "Sidebar Widget Title"
+msgstr "Título do widget da barra lateral"
+
+#: inc/customizer/customizer_typography.php:1539
+msgid "Sidebar Widgets"
+msgstr "Widgets da barra lateral"
+
+#: inc/customizer/customizer_typography.php:1473
+msgid "Only for Product checkout page"
+msgstr "Apenas para a página de checkout do produto"
+
+#: inc/customizer/customizer_typography.php:1398
+msgid "Only for product title in Shop Page"
+msgstr "Apenas para o título do produto na página da loja"
+
+#: inc/customizer/customizer_typography.php:1322
+msgid "Only for product detail page"
+msgstr "Apenas para a página de detalhes do produto"
+
+#: inc/customizer/customizer_typography.php:1291
+msgid "Shop Page"
+msgstr "Página da loja"
+
+#: inc/customizer/customizer_typography.php:1223
+msgid "Blog / Archive / Single Post"
+msgstr "Blog / Arquivo / Postagem única"
+
+#: inc/customizer/customizer_typography.php:1156
+#: inc/customizer/general-settings.php:140
+msgid "Button Text"
+msgstr "Texto do botão"
+
+#: inc/customizer/customizer_typography.php:1007
+msgid "Heading 6 (H6)"
+msgstr "Título 6 (H6)"
+
+#: inc/customizer/customizer_typography.php:933
+msgid "Heading 5 (H5)"
+msgstr "Título 5 (H5)"
+
+#: inc/customizer/customizer_typography.php:858
+msgid "Heading 4 (H4)"
+msgstr "Título 4 (H4)"
+
+#: inc/customizer/customizer_typography.php:784
+#: inc/customizer/customizer_typography.php:1472
+msgid "Heading 3 (H3)"
+msgstr "Título 3 (H3)"
+
+#: inc/customizer/customizer_typography.php:710
+#: inc/customizer/customizer_typography.php:1397
+msgid "Heading 2 (H2)"
+msgstr "Título 2 (H2)"
+
+#: inc/customizer/customizer_typography.php:636
+#: inc/customizer/customizer_typography.php:1321
+msgid "Heading 1 (H1)"
+msgstr "Título 1 (H1)"
+
+#: inc/customizer/customizer_typography.php:539
+msgid "Section Sub-Title"
+msgstr "Subtítulo da seção"
+
+#: inc/customizer/customizer_typography.php:138
+#: inc/customizer/customizer_typography.php:211
+#: inc/customizer/customizer_typography.php:284
+#: inc/customizer/customizer_typography.php:358
+#: inc/customizer/customizer_typography.php:425
+#: inc/customizer/customizer_typography.php:522
+#: inc/customizer/customizer_typography.php:597
+#: inc/customizer/customizer_typography.php:693
+#: inc/customizer/customizer_typography.php:767
+#: inc/customizer/customizer_typography.php:841
+#: inc/customizer/customizer_typography.php:915
+#: inc/customizer/customizer_typography.php:990
+#: inc/customizer/customizer_typography.php:1065
+#: inc/customizer/customizer_typography.php:1139
+#: inc/customizer/customizer_typography.php:1214
+#: inc/customizer/customizer_typography.php:1281
+#: inc/customizer/customizer_typography.php:1380
+#: inc/customizer/customizer_typography.php:1455
+#: inc/customizer/customizer_typography.php:1530
+#: inc/customizer/customizer_typography.php:1625
+#: inc/customizer/customizer_typography.php:1698
+#: inc/customizer/customizer_typography.php:1794
+#: inc/customizer/customizer_typography.php:1868
+msgid "Line height (px)"
+msgstr "Altura da linha (px)"
+
+#: inc/customizer/customizer_typography.php:123
+#: inc/customizer/customizer_typography.php:196
+#: inc/customizer/customizer_typography.php:269
+#: inc/customizer/customizer_typography.php:343
+#: inc/customizer/customizer_typography.php:410
+#: inc/customizer/customizer_typography.php:507
+#: inc/customizer/customizer_typography.php:582
+#: inc/customizer/customizer_typography.php:678
+#: inc/customizer/customizer_typography.php:752
+#: inc/customizer/customizer_typography.php:826
+#: inc/customizer/customizer_typography.php:900
+#: inc/customizer/customizer_typography.php:975
+#: inc/customizer/customizer_typography.php:1050
+#: inc/customizer/customizer_typography.php:1124
+#: inc/customizer/customizer_typography.php:1199
+#: inc/customizer/customizer_typography.php:1266
+#: inc/customizer/customizer_typography.php:1364
+#: inc/customizer/customizer_typography.php:1440
+#: inc/customizer/customizer_typography.php:1515
+#: inc/customizer/customizer_typography.php:1610
+#: inc/customizer/customizer_typography.php:1683
+#: inc/customizer/customizer_typography.php:1779
+#: inc/customizer/customizer_typography.php:1853
+msgid "Font size (px)"
+msgstr "Tamanho da fonte (px)"
+
+#: inc/customizer/customizer_theme_style.php:70
+msgid "Enable custom color skin"
+msgstr "Habilita cor personalizada do skin"
+
+#: inc/customizer/customizer_color_back_settings.php:500
+msgid "Paragraph Text Color"
+msgstr "Cor do texto do parágrafo"
+
+#: inc/customizer/customizer_color_back_settings.php:488
+msgid "H6 Color"
+msgstr "Cor H6"
+
+#: inc/customizer/customizer_color_back_settings.php:476
+msgid "H5 Color"
+msgstr "Cor H5"
+
+#: inc/customizer/customizer_color_back_settings.php:464
+msgid "H4 Color"
+msgstr "Cor H4"
+
+#: inc/customizer/customizer_color_back_settings.php:452
+msgid "H3 Color"
+msgstr "Cor H3"
+
+#: inc/customizer/customizer_color_back_settings.php:440
+msgid "H2 Color"
+msgstr "Cor H2"
+
+#: inc/customizer/customizer_color_back_settings.php:428
+msgid "H1 Color"
+msgstr "Cor H1"
+
+#: inc/customizer/customizer_color_back_settings.php:417
+#: inc/customizer/customizer_typography.php:606
+msgid "Content"
+msgstr "Conteúdo"
+
+#: inc/customizer/customizer_color_back_settings.php:359
+msgid "Breadcrumb Title"
+msgstr "Título da localização atual"
+
+#: inc/customizer/customizer_color_back_settings.php:345
+#: inc/customizer/customizer_color_back_settings.php:537
+#: inc/customizer/customizer_color_back_settings.php:622
+msgid "Title Color"
+msgstr "Cor do Título"
+
+#: inc/customizer/customizer_color_back_settings.php:247
+#: inc/customizer/customizer_typography.php:301
+msgid "Submenus"
+msgstr "Submenus"
+
+#: inc/customizer/customizer_color_back_settings.php:233
+msgid "Active Link Color"
+msgstr "Cor do link ativo"
+
+#: inc/customizer/customizer_color_back_settings.php:209
+#: inc/customizer/customizer_color_back_settings.php:285
+msgid "Text/Link Color"
+msgstr "Texto/Cor do Link"
+
+#: inc/customizer/customizer_color_back_settings.php:79
+#: inc/customizer/customizer_color_back_settings.php:396
+#: inc/customizer/customizer_color_back_settings.php:561
+#: inc/customizer/customizer_color_back_settings.php:646
+msgid "Link Color"
+msgstr "Cor do link"
+
+#: inc/customizer/customizer_color_back_settings.php:39
+#: inc/customizer/customizer_color_back_settings.php:197
+#: inc/customizer/customizer_color_back_settings.php:372
+#: inc/customizer/customizer_color_back_settings.php:525
+#: inc/customizer/customizer_color_back_settings.php:598
+msgid "Click here to apply the below color settings"
+msgstr "Clique aqui para aplicar as configurações de cores abaixo"
+
+#: inc/customizer/customizer-pro-feature.php:50
+msgid "Team Variations"
+msgstr "Variações da equipe"
+
+#: inc/customizer/customizer-pro-feature.php:42
+msgid "Testimonial Variations"
+msgstr "Variações de depoimento"
+
+#: inc/customizer/blog-page-options.php:16
+msgid "Main Title"
+msgstr "Título principal"
+
+#: inc/customizer/blog-options.php:74
+msgid "Drag And Drop To Rearrange"
+msgstr "Arraste e solte para reorganizar"
+
+#: inc/customizer/blog-options.php:34
+msgid "Full Content"
+msgstr "Conteúdo completo"
+
+#: inc/customizer/blog-options.php:33
+msgid "Excerpt"
+msgstr "Resumo"
+
+#: inc/customizer/blog-options.php:28
+msgid "Choose Options"
+msgstr "Escolha as opções"
+
+#: inc/breadcrumbs/breadcrumbs.php:38 inc/customizer/blog-page-options.php:12
+#: inc/menu/default_menu_walker.php:17
+msgid "Home"
+msgstr "Página inicial"
+
+#: functions.php:137 template-parts/content-search.php:33
+msgid "Read More"
+msgstr "Consulte mais informação"
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: class-tgm-plugin-activation.php:3520
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr "Instalando Plugin %1$s (%2$d/%3$d)"
+
+#: class-tgm-plugin-activation.php:3518
+msgid "All installations have been completed."
+msgstr "Todas as instalações foram concluído."
+
+#: class-tgm-plugin-activation.php:3515
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr "O processo de instalação e ativação está iniciando. Este processo pode demorar um pouco em alguns servidores, tenha paciência."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: class-tgm-plugin-activation.php:3512
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr "Instalando e ativando plugin %1$s (%2$d/%3$d)"
+
+#: class-tgm-plugin-activation.php:3510
+msgid "All installations and activations have been completed."
+msgstr "Todas as instalações e ativações foram concluídas."
+
+#. translators: 1: plugin name.
+#: class-tgm-plugin-activation.php:3509 class-tgm-plugin-activation.php:3517
+msgid "Hide Details"
+msgstr "Ocultar detalhes"
+
+#. translators: 1: plugin name.
+#: class-tgm-plugin-activation.php:3509 class-tgm-plugin-activation.php:3517
+msgid "Show Details"
+msgstr "Mostrar detalhes"
+
+#. translators: 1: plugin name.
+#: class-tgm-plugin-activation.php:3509
+msgid "%1$s installed and activated successfully."
+msgstr "%1$s instalado e ativado com sucesso."
+
+#: class-tgm-plugin-activation.php:3507
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr "O processo de instalação e ativação está iniciando. Este processo pode demorar um pouco em alguns servidores, tenha paciência."
+
+#. translators: 1: plugin name.
+#: class-tgm-plugin-activation.php:3503
+msgid "The installation of %1$s failed."
+msgstr "A instalação do %1$s falhou."
+
+#. translators: 1: plugin name, 2: error message.
+#: class-tgm-plugin-activation.php:3501
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr "Ocorreu um erro ao instalar %1$s: <strong>%2$s</strong>."
+
+#: class-tgm-plugin-activation.php:3158
+msgid "Plugin activation failed."
+msgstr "Ativação do plugin falhou."
+
+#: class-tgm-plugin-activation.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr "Não há plugins disponíveis para serem ativados nesse momento."
+
+#: class-tgm-plugin-activation.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr "Nenhum plugin foi selecionado para ser ativado. Nenhuma ação foi tomada."
+
+#: class-tgm-plugin-activation.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr "Não há plugins disponíveis para serem atualizados nesse momento."
+
+#: class-tgm-plugin-activation.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr "Não há plugins disponíveis para serem instalados nesse momento."
+
+#: class-tgm-plugin-activation.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr "Nenhum plugin foi selecionado para ser atualizado. Nenhuma ação foi tomada."
+
+#: class-tgm-plugin-activation.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr "Nenhum plugin foi selecionado para ser instalado. Nenhuma ação foi realizada."
+
+#: class-tgm-plugin-activation.php:2723
+msgid "Update"
+msgstr "Atualizar"
+
+#: class-tgm-plugin-activation.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr "Mensagem do autor do plugin sobre a atualização:"
+
+#: class-tgm-plugin-activation.php:2548
+msgid "Source"
+msgstr "Origem"
+
+#: class-tgm-plugin-activation.php:2498
+msgid "Minimum required version:"
+msgstr "Versão mínima obrigatório:"
+
+#: class-tgm-plugin-activation.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr "desconhecido"
+
+#. translators: 1: number of plugins.
+#: class-tgm-plugin-activation.php:2400
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] "Para ativar <span class=\"count\">(%s)</span>"
+msgstr[1] "Para ativar <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: class-tgm-plugin-activation.php:2392
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] "Para instalar <span class=\"count\">(%s)</span>"
+msgstr[1] "Para instalar <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: class-tgm-plugin-activation.php:2388
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "Todo <span class=\"count\">(%s)</span>"
+msgstr[1] "Todos os <span class=\"count\">(%s)</span>"
+
+#. translators: 1: install status, 2: update status
+#: class-tgm-plugin-activation.php:2342
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: class-tgm-plugin-activation.php:2330
+msgid "Requires Update"
+msgstr "Atualização exigida"
+
+#: class-tgm-plugin-activation.php:2319
+msgid "Installed But Not Activated"
+msgstr "Instalado mas não ativado"
+
+#: class-tgm-plugin-activation.php:2298
+msgid "Pre-Packaged"
+msgstr "Pré-empacotado"
+
+#: class-tgm-plugin-activation.php:2295
+msgid "External Source"
+msgstr "Fonte externa"
+
+#: class-tgm-plugin-activation.php:2292
+msgid "WordPress Repository"
+msgstr "Repositório WordPress"
+
+#: class-tgm-plugin-activation.php:2273
+msgid "Required"
+msgstr "Necessário"
+
+#: class-tgm-plugin-activation.php:1121 class-tgm-plugin-activation.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr "e"
+
+#: class-tgm-plugin-activation.php:937
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr "O pacote remoto de plugin consiste em mais de um arquivo, mas os arquivos não estão empacotados em uma pasta."
+
+#: class-tgm-plugin-activation.php:934 class-tgm-plugin-activation.php:937
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr "Entre em contato com o desenvolvedor do plugin e solicite um pacote de acordo com as diretrizes do WordPress."
+
+#: class-tgm-plugin-activation.php:934
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr "O pacote de plug-in remoto não contém uma pasta com a lesma desejada e a renomeação não funcionou."
+
+#: class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr "Atualização necessária"
+
+#: class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr "Esse plugin precisa ser atualizado para ser compatível com o seu tema."
+
+#: class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr "Contate o administrador deste site para qualquer ajuda."
+
+#: class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr "Dispensar essa notificação"
+
+#. translators: 1: dashboard link.
+#: class-tgm-plugin-activation.php:394
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr "Todos os plug-ins foram instalados e ativados com sucesso. %1$s"
+
+#. translators: 1: plugin name.
+#: class-tgm-plugin-activation.php:392
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr "O plug-in não foi ativado. É necessária uma versão mais atualizada do %s para este tema. Por favor, atualize o plug-in. "
+
+#. translators: 1: plugin name.
+#: class-tgm-plugin-activation.php:390
+msgid "No action taken. Plugin %1$s was already active."
+msgstr "Nenhuma ação foi realizada. O plug-in %1$s já estava ativado."
+
+#: class-tgm-plugin-activation.php:388 class-tgm-plugin-activation.php:2952
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] "O seguinte plugin foi ativado com sucesso:"
+msgstr[1] "Os seguintes plugins foram ativados com sucesso:"
+
+#: class-tgm-plugin-activation.php:387 class-tgm-plugin-activation.php:3159
+msgid "Plugin activated successfully."
+msgstr "Plugin ativado com sucesso."
+
+#: class-tgm-plugin-activation.php:386 class-tgm-plugin-activation.php:827
+#: class-tgm-plugin-activation.php:2533 class-tgm-plugin-activation.php:3580
+msgid "Return to the Dashboard"
+msgstr "Voltar para o painel"
+
+#: class-tgm-plugin-activation.php:385
+msgid "Return to Required Plugins Installer"
+msgstr "Voltar para a instalação dos plugins necessários"
+
+#: class-tgm-plugin-activation.php:380
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] "Iniciar ativação do plug-in"
+msgstr[1] "Iniciar ativação dos plugins"
+
+#: class-tgm-plugin-activation.php:375
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] "Iniciar atualização do plugin"
+msgstr[1] "Iniciar atualização dos plugins"
+
+#: class-tgm-plugin-activation.php:370
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] "Iniciar instalação do plugin"
+msgstr[1] "Iniciar instalação dos plugins"
+
+#: class-tgm-plugin-activation.php:333
+msgid "Something went wrong with the plugin API."
+msgstr "Alguma coisa deu errado com a API do plug-in."
+
+#. translators: %s: plugin name.
+#: class-tgm-plugin-activation.php:332
+msgid "Updating Plugin: %s"
+msgstr "Atualizando plugin: %s"
+
+#. translators: %s: plugin name.
+#: class-tgm-plugin-activation.php:330
+msgid "Installing Plugin: %s"
+msgstr "Instalando plugin: %s"
+
+#: class-tgm-plugin-activation.php:328
+msgid "Install Plugins"
+msgstr "Instalar Plugins"
+
+#: class-tgm-plugin-activation.php:327
+msgid "Install Required Plugins"
+msgstr "Instalar plugins necessários"
+
+#: admin/tab-pages/getting-started.php:150
+msgid "Free vs Plus"
+msgstr "Grátis vs Plus"
+
+#: admin/tab-pages/getting-started.php:75
+msgid "Testimonial section with grid effect"
+msgstr "Seção de depoimento com efeito de grade"
+
+#: admin/tab-pages/getting-started.php:66
+msgid "Team section with grid effect"
+msgstr "Seção da equipe com efeito de grade"
+
+#: admin/tab-pages/getting-started.php:114
+#: inc/customizer/customizer_theme_style.php:58
+msgid "Theme Style Settings"
+msgstr "Configurações de estilo de tema"
+
+#: admin/tab-pages/getting-started.php:108
+#: inc/customizer/customizer_color_back_settings.php:11
+msgid "Colors & Background"
+msgstr "Cores e fundo"
+
+#: admin/tab-pages/getting-started.php:96
+#: inc/customizer/customizer_sections_settings.php:78
+msgid "Blog Options"
+msgstr "Opções de blog"
+
+#: admin/inc/class-spicethemes-about-page.php:330
+#: class-tgm-plugin-activation.php:2726
+#: inc/customizer/customizer-recommended-plugin.php:18
+msgid "Activate"
+msgstr "Ativar"
+
+#: admin/inc/class-spicethemes-about-page.php:225
+msgid "Getting Started"
+msgstr "Começar"
+
+#: 404.php:17
+msgid "The page you're looking for doesn't exist."
+msgstr "A página que você está procurando não existe."
+
+#: 404.php:16
+msgid "Oops, Page Not Found!"
+msgstr "Opa! Página não encontrada..!"
+
+#: inc/header/header-nav.php:47
+msgid "Search…"
+msgstr "Pesquise..."
+
+#. translators: 1: number of plugins.
+#: class-tgm-plugin-activation.php:2396
+msgid "Updates Available <span class=\"count\">(%s)</span>"
+msgid_plural "Updates Available <span class=\"count\">(%s)</span>"
+msgstr[0] "Atualizações disponíveis <span class=\"count\">(%s)</span>"
+msgstr[1] "Atualizações disponíveis <span class=\"count\">(%s)</span>"
+
+#: admin/inc/include-companion.php:96
+msgid "You have installed the Spice Box plugin. To take advantage of this theme's features in the customizer, you need to activate it."
+msgstr "Você instalou o plugin Spice Box. Para aproveitar os recursos deste tema no personalizador, você precisa ativá-lo."
+
+#: inc/customizer/single-blog-options.php:43
+msgid "Hide/Show Date"
+msgstr "Ocultar / Mostrar data"
+
+#: inc/customizer/general-settings.php:105
+#: inc/customizer/general-settings.php:120
+msgid "After Menu"
+msgstr "Depois do menu"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://spicethemes.com"
+msgstr "https://spicethemes.com"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://spicethemes.com/busicare-wordpress-theme/"
+msgstr "https://spicethemes.com/busicare-wordpress-theme/"

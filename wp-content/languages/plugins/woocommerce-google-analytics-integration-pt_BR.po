@@ -1,0 +1,87 @@
+# Translation of Plugins - Google Analytics for WooCommerce - Stable (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - Google Analytics for WooCommerce - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-02-05 23:17:28+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - Google Analytics for WooCommerce - Stable (latest release)\n"
+
+#: woocommerce-google-analytics-integration.php:122
+msgid "Documentation"
+msgstr "Documentação"
+
+#: includes/class-wc-abstract-google-analytics-js.php:173
+#: assets/js/build/main.js:1
+msgid "Product List"
+msgstr "Lista de produtos"
+
+#: includes/class-wc-abstract-google-analytics-js.php:170
+msgid "Search Results"
+msgstr "Pesquisar resultados"
+
+#: includes/class-wc-google-analytics.php:130
+msgid "\"Display Advertising\" Support"
+msgstr "Suporte a \"Exibição de Publicidade\""
+
+#: includes/class-wc-google-analytics.php:154
+msgid "Purchase Transactions"
+msgstr "Transações de compra"
+
+#: includes/class-wc-google-analytics.php:155
+msgid "This requires a payment gateway that redirects to the thank you/order received page after payment. Orders paid with gateways which do not do this will not be tracked."
+msgstr "Isto querer um método de pagamento que redirecione para a página de \"Pedido recebido\" depois do pagamento. Os pedidos pagos em métodos de pagamentos que não fazem isso, não serão rastreados."
+
+#: includes/class-wc-google-analytics.php:161
+msgid "Add to Cart Events"
+msgstr "Eventos de adicionar ao carrinho"
+
+#: includes/class-wc-google-analytics.php:167
+msgid "Remove from Cart Events"
+msgstr "Eventos de remover do carrinho"
+
+#: includes/class-wc-google-analytics.php:174
+msgid "Product Impressions from Listing Pages"
+msgstr "Impressões de produtos a partir páginas de listagem"
+
+#: includes/class-wc-google-analytics.php:181
+msgid "Product Clicks from Listing Pages"
+msgstr "Cliques em produtos a partir da páginas de listagem"
+
+#: includes/class-wc-google-analytics.php:188
+msgid "Product Detail Views"
+msgstr "Detalhes das visualizações de produtos"
+
+#: includes/class-wc-google-analytics.php:195
+msgid "Checkout Process Initiated"
+msgstr "Processo de finalização iniciado"
+
+#: includes/class-wc-google-analytics.php:215
+msgid "Please allow Google Analytics 24 hours to start displaying results."
+msgstr "Por favor, note que o Google Analytics leva 24 horas para começar a exibir resultados."
+
+#: includes/class-wc-google-analytics.php:221
+msgid "Please note, for transaction tracking to work properly, you will need to use a payment gateway that redirects the customer back to a WooCommerce order received/thank you page."
+msgstr "Por favor, note que para as opções de rastreamento funcionarem corretamente, você precisará de um método de pagamento que redireciona o cliente de volta para a página de pedido recebido do WooCommerce."
+
+#. Author of the plugin
+#: woocommerce-google-analytics-integration.php
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: includes/class-wc-google-analytics.php:33
+msgid "Google Analytics"
+msgstr "Google Analytics"
+
+#: includes/class-wc-google-analytics.php:34
+msgid "Google Analytics is a free service offered by Google that generates detailed statistics about the visitors to a website."
+msgstr "Google Analytics é um serviço gratuito oferecido pelo Google que gera estatísticas detalhadas sobre os visitantes para um site."
+
+#. Description of the plugin
+#: woocommerce-google-analytics-integration.php
+msgid "Allows Google Analytics tracking code to be inserted into WooCommerce store pages."
+msgstr "Permite que o código de monitoramento do Google Analytics seja inserido nas páginas da loja WooCommerce."

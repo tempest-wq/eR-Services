@@ -1,0 +1,89 @@
+/*
+Theme Name: eR-Services
+Description: Tema da plataforma eR-Services
+Author: Vitor André e Jonatas Caetano
+Version: 1.0
+*/
+
+:root { --bg-color: #d8dddb; --dark-bg: #2a2a2a; --yellow: #dca73a; --text-dark: #333; --text-light: #fff; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: var(--bg-color); color: var(--text-dark); display: flex; flex-direction: column; min-height: 100vh; }
+.topbar { background: var(--dark-bg); color: var(--text-light); padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+.logo { font-size: 24px; cursor: pointer; font-weight: bold; }
+.topbar button { background: none; border: none; color: white; cursor: pointer; margin-left: 20px; font-size: 16px; transition: 0.2s; }
+.topbar button:hover { color: var(--yellow); }
+.hero { text-align: center; padding: 100px 20px; color: var(--text-dark); }
+.hero h1 { font-size: 3.5em; margin-bottom: 15px; font-weight: normal; }
+.btn-yellow { background: var(--yellow); color: white; border: none; padding: 12px 25px; font-size: 16px; font-weight: bold; cursor: pointer; border-radius: 4px; transition: 0.2s; }
+.btn-yellow:hover { opacity: 0.9; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; padding: 40px; max-width: 1200px; margin: 0 auto; width: 100%; }
+.card { background: white; padding: 25px; border-radius: 8px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05); transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); }
+.card img { max-width: 130px; height: 130px; object-fit: contain; margin-bottom: 15px; }
+.price { font-size: 22px; color: var(--yellow); font-weight: bold; margin: 15px 0; }
+.account-wrapper { display: flex; max-width: 1200px; margin: 40px auto; background: #fff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow: hidden; width: 100%; }
+.account-sidebar { width: 250px; background: #f9f9f9; border-right: 1px solid #eee; }
+.account-sidebar ul { list-style: none; padding: 0; margin: 0; }
+.account-sidebar button { width: 100%; text-align: left; padding: 15px 20px; background: none; border: none; cursor: pointer; font-size: 16px; color: var(--text-dark); border-bottom: 1px solid #eee; }
+.account-sidebar button.active { background: var(--yellow); color: #fff; font-weight: bold; }
+.account-content { flex: 1; padding: 40px; }
+.form-group { margin-bottom: 15px; text-align: left; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+.form-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+.cart-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.cart-table th, .cart-table td { padding: 15px; border-bottom: 1px solid #ddd; text-align: left; }
+
+.checkout-grid { 
+    display: grid; 
+    grid-template-columns: 2fr 1fr; 
+    gap: 40px; 
+    max-width: 1100px; 
+    margin: 40px auto; 
+    padding: 0 20px;
+}
+.summary-box { 
+    background: #fff; 
+    padding: 20px; 
+    border: 1px solid #eee; 
+    border-radius: 4px;
+    height: fit-content;
+}
+.summary-item { display: flex; justify-content: space-between; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.table-responsive table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+.account-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .account-wrapper {
+        flex-direction: row;
+    }
+    
+    .account-sidebar {
+        width: 250px;
+        flex-shrink: 0;
+    }
+
+    .account-content {
+        flex: 1;
+        min-width: 0;
+    }
+}

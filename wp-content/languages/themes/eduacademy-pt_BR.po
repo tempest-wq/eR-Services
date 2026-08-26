@@ -1,0 +1,411 @@
+# Translation of Themes - Eduacademy in Portuguese (Brazil)
+# This file is distributed under the same license as the Themes - Eduacademy package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-11-11 09:51:47+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Themes - Eduacademy\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Eduacademy is a modern education WordPress theme ideal for schools, instructors, and course platforms. It supports Masteriyo, LearnPress, Tutor LMS, and Sensei LMS, making it easy to create structured courses and manage students. With clean design, mobile responsiveness, and full WooCommerce support, Eduacademy helps you build high-converting LMS websites quickly using Elementor or the block editor."
+msgstr "Eduacademy é um tema WordPress moderno para educação, ideal para escolas, instrutores e plataformas de cursos. Ele é compatível com Masteriyo, LearnPress, Tutor LMS e Sensei LMS, facilitando a criação de cursos estruturados e o gerenciamento de alunos. Com design limpo, responsividade para dispositivos móveis e suporte completo ao WooCommerce, o Eduacademy ajuda você a criar sites LMS de alta conversão rapidamente, usando o Elementor ou o editor de blocos."
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Eduacademy"
+msgstr "Eduacademy"
+
+#: styles/Orange.json
+msgctxt "Style variation name"
+msgid "Orange"
+msgstr "Laranja"
+
+#: styles/darkmode.json
+msgctxt "Style variation name"
+msgid "Dark mode"
+msgstr "Modo escuro"
+
+#: styles/branches.json
+msgctxt "Style variation name"
+msgid "Branches"
+msgstr "Galhos"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Rodapé"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Alt"
+msgstr "Alt"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Simple"
+msgstr "Simples"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Cabeçalho"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr "Enorme"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr "Extra grande"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Grande"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Médio"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr "Normal"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Pequeno"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Figtree"
+msgstr "Figtree"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Open Sans"
+msgstr "Open Sans"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Source Sans Pro"
+msgstr "Source Sans Pro"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Playfair Display"
+msgstr "Exibição Playfair"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Spline Sans"
+msgstr "Spline Sans"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Outfit"
+msgstr "Outfit"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Hanken Grotesk"
+msgstr "Hanken Grotesk"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Fraunces"
+msgstr "França"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Albert Sans"
+msgstr "Albert Sans"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#: theme.json styles/branches.json styles/darkmode.json styles/Orange.json
+msgctxt "Color name"
+msgid "Foreground Alt"
+msgstr "Primeiro plano alternativo"
+
+#: theme.json styles/branches.json styles/darkmode.json styles/Orange.json
+msgctxt "Color name"
+msgid "Background Alt"
+msgstr "Plano de fundo alternativo"
+
+#: theme.json styles/branches.json styles/darkmode.json styles/Orange.json
+msgctxt "Color name"
+msgid "Background Dark"
+msgstr "Background Dark"
+
+#: theme.json styles/branches.json styles/darkmode.json styles/Orange.json
+msgctxt "Color name"
+msgid "Accent Secondary"
+msgstr "Destaque secundário"
+
+#: theme.json styles/branches.json styles/darkmode.json styles/Orange.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Realce"
+
+#: theme.json styles/branches.json styles/darkmode.json styles/Orange.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr "Primeiro plano"
+
+#: theme.json styles/branches.json styles/darkmode.json styles/Orange.json
+msgctxt "Color name"
+msgid "Background"
+msgstr "Fundo"
+
+#: inc/patterns/templates/single-post-cover.php:18
+msgid "Single Post 3 (Cover)"
+msgstr "Postagem única 3 (Capa)"
+
+#: inc/patterns/templates/single-post-cover-boxed.php:18
+msgid "Single Post 2 (Cover Boxed)"
+msgstr "Postagem única 2 (Caixa de Capa)"
+
+#: inc/patterns/templates/archive-list.php:18
+msgid "Archive List"
+msgstr "Lista de arquivos"
+
+#: inc/patterns/templates/archive-cover.php:18
+msgid "Archive (Cover)"
+msgstr "Arquivo (Capa)"
+
+#: inc/patterns/page_titles/page-title-1.php:18
+#: inc/patterns/page_titles/page-title-2.php:20
+msgid "Page Title"
+msgstr "Título da Página"
+
+#: inc/patterns/loops/posts-4.php:16
+msgid "Posts 4"
+msgstr "Posts 4"
+
+#: inc/patterns/loops/posts-3.php:16
+msgid "Posts 3"
+msgstr "Posts 3"
+
+#: inc/patterns/loops/posts-1.php:16 inc/patterns/loops/posts-2.php:16
+msgid "Posts"
+msgstr "Posts"
+
+#: inc/patterns/layout/testimonials-2.php:22
+msgid "Testimonials 2"
+msgstr "Depoimentos 2"
+
+#: inc/patterns/layout/testimonials-1.php:22
+msgid "Testimonials 1"
+msgstr "Depoimentos 1"
+
+#: inc/patterns/layout/pricing-2.php:16
+msgid "Pricing 2"
+msgstr "Preço 2"
+
+#: inc/patterns/layout/pricing-1.php:16
+msgid "Pricing 1"
+msgstr "Preço 1"
+
+#: inc/patterns/layout/instructors.php:22
+msgid "Instructors"
+msgstr "Instrutores"
+
+#: inc/patterns/layout/hero-2.php:21
+msgid "HSimple Hero"
+msgstr "Simple Hero"
+
+#: inc/patterns/layout/hero-1.php:24
+msgid "Hero with Courses"
+msgstr "Hero com Cursos"
+
+#: inc/patterns/layout/features-2.php:22
+msgid "Features 2"
+msgstr "Recursos 2"
+
+#: inc/patterns/layout/features-1.php:25
+msgid "Features 1"
+msgstr "Recursos 1"
+
+#: inc/patterns/layout/faq.php:16
+msgid "FAQ"
+msgstr "FAQ"
+
+#: inc/patterns/layout/curriculum.php:20
+msgid "Curriculum"
+msgstr "Currículo"
+
+#: inc/patterns/layout/courses-3.php:21
+msgid "Courses 3"
+msgstr "Cursos 3"
+
+#: inc/patterns/layout/courses-2.php:22
+msgid "Courses 2"
+msgstr "Cursos 2"
+
+#: inc/patterns/layout/courses-1.php:22
+msgid "Courses 1"
+msgstr "Cursos 1"
+
+#: inc/patterns/layout/course-cta.php:24
+msgid "Course CTA"
+msgstr "Curso CTA"
+
+#: inc/patterns/layout/course-cta-2.php:21
+msgid "Course CTA 2"
+msgstr "Curso CTA2"
+
+#: inc/patterns/layout/content-4.php:20
+msgid "Content 4"
+msgstr "Conteúdo 4"
+
+#: inc/patterns/layout/content-3.php:16
+msgid "Content 3"
+msgstr "Conteúdo 3"
+
+#: inc/patterns/layout/content-2.php:20
+msgid "Content 2"
+msgstr "Conteúdo 2"
+
+#: inc/patterns/layout/content-1.php:25
+msgid "Content 1"
+msgstr "Conteúdo 1"
+
+#: inc/Core.php:87
+msgid "Primary Menu"
+msgstr "Menu principal"
+
+#: inc/Block_Patterns.php:67
+msgid "Full-page layouts that can be used as templates"
+msgstr "Layouts de página inteira que podem ser usados como modelos"
+
+#: inc/Block_Patterns.php:66
+msgid "Eduacademy Layouts"
+msgstr "Layouts de Eduacademy"
+
+#: inc/Block_Patterns.php:63
+msgid "Patterns for several sections and components"
+msgstr "Padrões para várias seções e componentes"
+
+#: inc/Block_Patterns.php:62
+msgid "Eduacademy Patterns"
+msgstr "Padrões de Eduacademy"
+
+#: inc/Admin.php:148
+msgid "Masteriyo LMS preview"
+msgstr "Pré-visualização do Masteriyo LMS"
+
+#: inc/Admin.php:140
+msgid "Learn More"
+msgstr "Saiba mais"
+
+#. translators: %s: Masteriyo LMS
+#: inc/Admin.php:135
+msgid "Install & Activate %s"
+msgstr "Instalar e ativar %s"
+
+#. translators: %s: Masteriyo LMS
+#: inc/Admin.php:133
+msgid "Activate %s"
+msgstr "Ativar %s"
+
+#: inc/Admin.php:123
+msgid "Drag & drop builder with quizzes, certificates & assignments"
+msgstr "Construtor de arrastar e soltar com questionários, certificados e tarefas"
+
+#: inc/Admin.php:123
+msgid "Complete course builder"
+msgstr "Construtor de cursos completo"
+
+#: inc/Admin.php:122
+msgid "Built-in payment system with Stripe, PayPal & more"
+msgstr "Sistema de pagamento integrado com Stripe, PayPal e mais"
+
+#: inc/Admin.php:122
+msgid "Multiple payment options"
+msgstr "Doações únicas e recorrentes com valores personalizáveis"
+
+#: inc/Admin.php:121
+msgid "Install and create your first course in minutes"
+msgstr "Instale e crie seu primeiro curso em minutos"
+
+#: inc/Admin.php:121
+msgid "Quick setup"
+msgstr "Configuração rápida"
+
+#: inc/Admin.php:120
+msgid "The complete WordPress LMS solution for educators and businesses. Build engaging courses, track student progress, and monetize your knowledge with zero coding required. "
+msgstr "A solução completa de LMS WordPress para educadores e empresas. Crie cursos envolventes, acompanhe o progresso dos alunos e monetize seu conhecimento sem precisar de codificação."
+
+#. translators: %s: Masteriyo LMS
+#: inc/Admin.php:116
+msgid "Create and Sell Online Courses with %s!"
+msgstr "Crie e venda cursos on-line com %s!"
+
+#: inc/Admin.php:111
+msgid "The theme was designed to work best with Masteriyo LMS"
+msgstr "O tema foi projetado para funcionar melhor com o Masteriyo LMS"
+
+#: inc/Admin.php:99
+msgid "Done"
+msgstr "Concluído"
+
+#: inc/Admin.php:98
+msgid "Installing"
+msgstr "Instalando"
+
+#: inc/Admin.php:97
+msgid "Activating"
+msgstr "Ativando"
+
+#. translators: %s: commands to run the theme
+#: functions.php:106
+msgid "You appear to be running the Eduacademy theme from source code. Please finish installation by running %s."
+msgstr "Parece que você está executando o tema Eduacademy a partir do código-fonte. Por favor, conclua a instalação executando %s."
+
+#: functions.php:57
+msgid "upgrading PHP to the latest version"
+msgstr "atualizando o PHP para a versão mais recente"
+
+#. translators: %s message to upgrade PHP to the latest version
+#: functions.php:53
+msgid "Hey, we've noticed that you're running an outdated version of PHP which is no longer supported. Make sure your site is fast and secure, by %1$s. Eduacademy's minimal requirement is PHP%2$s."
+msgstr "Olá, notamos que você está executando uma versão desatualizada do PHP que não é mais suportada. Certifique-se de que seu site seja rápido e seguro, por %1$s. O requisito mínimo da Eduacademy é PHP%2$s."
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://themeisle.com"
+msgstr "https://themeisle.com"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "ThemeIsle"
+msgstr "ThemeIsle"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://github.com/Codeinwp/eduacademy/"
+msgstr "https://github.com/Codeinwp/eduacademy/"
